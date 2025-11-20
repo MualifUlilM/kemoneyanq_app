@@ -1,0 +1,187 @@
+{
+  "appTitle": "Kemoneyanq",
+  "dashboardTitle": "Dashboard",
+  "summaryThisMonth": "This Month Summary",
+  "incomeLabel": "Income",
+  "expenseLabel": "Expense",
+  "compareLastMonth": "Compared to Last Month",
+  "recommendationTitle": "Recommendations",
+  "recommendationEmpty": "No recommendations yet. Add transactions to begin.",
+  "categoryBreakdownTitle": "Spending by Category",
+  "categoryNoData": "No category data yet.",
+  "trendTitle": "6-Month Trend",
+  "trendNoData": "No trend data yet.",
+  "stableLabel": "Stable",
+  "loadingLabel": "Loading...",
+  "loadFailed": "Failed to load.",
+
+  "transactionsTitle": "Transactions",
+  "noTransactions": "No transactions this month.",
+  "searchTransactions": "Search transactions",
+  "filterAll": "All",
+  "filterIncome": "Income",
+  "filterExpense": "Expense",
+  "filterTransfer": "Transfer",
+  "allWallets": "All Wallets",
+  "monthPickerLabel": "{month}",
+  "@monthPickerLabel": {
+    "placeholders": {
+      "month": {}
+    }
+  },
+
+  "transactionDetailTitle": "Transaction Detail",
+  "transactionNotFound": "Transaction not found.",
+  "typeLabel": "Type",
+  "dateLabel": "Date",
+  "amountLabel": "Amount",
+  "transactionDeleteTitle": "Delete Transaction",
+  "transactionDeleteMessage": "This transaction will be deleted permanently. Continue?",
+
+  "addTransactionTitle": "Add Transaction",
+  "editTransactionTitle": "Edit Transaction",
+  "saveLabel": "Save",
+  "updateLabel": "Update",
+  "descriptionLabel": "Description",
+  "categoryLabel": "Category",
+  "walletLabel": "Wallet",
+  "selectWalletFirst": "Please choose a wallet first.",
+  "amountRequired": "Amount is required.",
+  "amountInvalid": "Amount is invalid.",
+  "saveFailed": "Failed to save data.",
+  "loadCategoryFailed": "Failed to load categories.",
+  "loadWalletFailed": "Failed to load wallets.",
+  "noWallets": "No wallets yet.",
+  "createMainWallet": "Create Main Wallet",
+
+  "walletsTitle": "Wallets",
+  "addWalletFirst": "Add your first wallet",
+  "walletNameLabel": "Wallet Name",
+  "currencyCodeLabel": "Currency Code",
+  "initialBalanceLabel": "Initial Balance",
+  "walletDeleteTitle": "Delete Wallet",
+  "walletDeleteMessage": "Wallet {name} will be deleted permanently.",
+  "@walletDeleteMessage": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "walletHasTransactions": "This wallet still has transactions. Remove them first.",
+  "needTwoWallets": "You need at least 2 wallets to transfer.",
+  "walletsMustDiffer": "Source and destination wallets must be different.",
+
+  "transferTitle": "Transfer Between Wallets",
+  "transferShort": "Transfer",
+  "noCategoryLabel": "No Category",
+  "editTransferTitle": "Edit Transfer",
+  "fromWalletLabel": "From Wallet",
+  "toWalletLabel": "To Wallet",
+  "transferAmountLabel": "Transfer Amount",
+  "transferButton": "Transfer",
+
+  "savingsTitle": "Savings",
+  "addSavingsGoal": "Create savings goal",
+  "savingsGoalTitle": "New Savings Goal",
+  "savingsTargetLabel": "Target Amount",
+  "savingsNoteLabel": "Note (optional)",
+  "savingsRemainingLabel": "Remaining: {value}",
+  "@savingsRemainingLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "savingsAddDepositTitle": "Add Savings",
+  "savingsDepositAmountLabel": "Amount",
+  "savingsEditTitle": "Edit Savings Goal",
+  "savingsDeleteTitle": "Delete Savings Goal",
+  "savingsDeleteMessage": "This goal will be deleted permanently. Continue?",
+  "savingsNeedWallet": "Add a wallet first.",
+
+  "settingsTitle": "Settings",
+  "dailyNotificationTitle": "Daily Reminder",
+  "dailyNotificationLoading": "Loading...",
+  "dailyNotificationTime": "Reminder at {time}",
+  "@dailyNotificationTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "changeReminderTime": "Change Reminder Time",
+  "languageLabel": "Language",
+  "currencyDefaultLabel": "Default Currency",
+  "securityLabel": "Security",
+  "appLockTitle": "App Lock",
+  "biometricTitle": "Use Biometrics",
+  "biometricPrompt": "Enable biometrics for faster unlock?",
+  "categoriesTitle": "Categories",
+  "categoriesSubtitle": "Manage categories & keywords",
+  "insightsTitle": "Insights",
+  "insightsSubtitle": "Charts & trends",
+  "backupTitle": "Encrypted Backup",
+  "backupSubtitle": "Save backup file on device",
+  "restoreTitle": "Restore Backup",
+  "restoreSubtitle": "Pick an encrypted backup file",
+  "backupSaved": "Backup saved: {path}",
+  "@backupSaved": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "backupFailed": "Failed to create backup.",
+  "restoreSuccess": "Restore completed.",
+  "restoreFailed": "Restore failed.",
+  "statusActive": "Active",
+  "statusInactive": "Inactive",
+  "optionalIfAvailable": "Optional if available",
+
+  "onboardingTitle": "Manage your finances offline",
+  "onboardingSubtitle": "Track income, expenses, savings, and wallets without internet.",
+  "onboardingCard1Title": "Log daily transactions",
+  "onboardingCard1Desc": "Fast input with keyword-based auto category.",
+  "onboardingCard2Title": "Track savings & wallets",
+  "onboardingCard2Desc": "Multi-wallet and goal progress stay visible.",
+  "onboardingCard3Title": "Daily reminder",
+  "onboardingCard3Desc": "Set a reminder time so you never forget.",
+  "onboardingStart": "Get Started",
+  "onboardingSetupPin": "Set PIN & Biometrics",
+
+  "appLockTitle": "Enter PIN",
+  "setPinTitle": "Set PIN",
+  "appLockSubtitle": "To keep your financial data secure.",
+  "pinLabel": "PIN",
+  "confirmPinLabel": "Confirm PIN",
+  "unlockButton": "Unlock",
+  "biometricButton": "Use Biometrics",
+  "pinWrong": "Wrong PIN",
+  "pinTooShort": "PIN must be at least 4 digits.",
+  "pinMismatch": "PINs do not match.",
+  "biometricFailed": "Biometric failed",
+
+  "categoriesEmpty": "Add a category",
+  "categoryTypeExpense": "Expense",
+  "categoryTypeIncome": "Income",
+  "keywordLabel": "Keywords (comma separated)",
+  "nameLabel": "Name",
+  "deleteCategoryTitle": "Delete Category",
+  "deleteCategoryMessage": "Category {name} will be deleted permanently.",
+  "@deleteCategoryMessage": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+
+  "insightTrendTitle": "Income vs Expense (6 months)",
+  "insightCategoryTitle": "Spending by Category",
+  "insightNoTrend": "No trend data yet.",
+  "insightNoCategory": "No category data yet.",
+
+  "commonCancel": "Cancel",
+  "commonSave": "Save",
+  "commonDelete": "Delete",
+  "commonEdit": "Edit",
+  "commonAdd": "Add",
+  "commonYes": "Yes",
+  "commonNo": "No",
+  "commonStart": "Start",
+  "commonContinue": "Continue"
+}

@@ -1,0 +1,187 @@
+{
+  "appTitle": "Kemoneyanq",
+  "dashboardTitle": "Dashboard",
+  "summaryThisMonth": "Ringkasan Bulan Ini",
+  "incomeLabel": "Pemasukan",
+  "expenseLabel": "Pengeluaran",
+  "compareLastMonth": "Perbandingan Bulan Lalu",
+  "recommendationTitle": "Rekomendasi",
+  "recommendationEmpty": "Belum ada rekomendasi. Tambahkan transaksi untuk memulai.",
+  "categoryBreakdownTitle": "Pengeluaran per Kategori",
+  "categoryNoData": "Belum ada data kategori.",
+  "trendTitle": "Tren 6 Bulan",
+  "trendNoData": "Belum ada data tren.",
+  "stableLabel": "Stabil",
+  "loadingLabel": "Memuat...",
+  "loadFailed": "Gagal memuat.",
+
+  "transactionsTitle": "Transaksi",
+  "noTransactions": "Belum ada transaksi bulan ini.",
+  "searchTransactions": "Cari transaksi",
+  "filterAll": "Semua",
+  "filterIncome": "Pemasukan",
+  "filterExpense": "Pengeluaran",
+  "filterTransfer": "Transfer",
+  "allWallets": "Semua Wallet",
+  "monthPickerLabel": "{month}",
+  "@monthPickerLabel": {
+    "placeholders": {
+      "month": {}
+    }
+  },
+
+  "transactionDetailTitle": "Detail Transaksi",
+  "transactionNotFound": "Transaksi tidak ditemukan.",
+  "typeLabel": "Jenis",
+  "dateLabel": "Tanggal",
+  "amountLabel": "Jumlah",
+  "transactionDeleteTitle": "Hapus Transaksi",
+  "transactionDeleteMessage": "Transaksi ini akan dihapus permanen. Lanjutkan?",
+
+  "addTransactionTitle": "Tambah Transaksi",
+  "editTransactionTitle": "Edit Transaksi",
+  "saveLabel": "Simpan",
+  "updateLabel": "Perbarui",
+  "descriptionLabel": "Deskripsi",
+  "categoryLabel": "Kategori",
+  "walletLabel": "Wallet",
+  "selectWalletFirst": "Pilih wallet terlebih dahulu.",
+  "amountRequired": "Jumlah transaksi wajib diisi.",
+  "amountInvalid": "Jumlah transaksi tidak valid.",
+  "saveFailed": "Gagal menyimpan data.",
+  "loadCategoryFailed": "Gagal memuat kategori.",
+  "loadWalletFailed": "Gagal memuat wallet.",
+  "noWallets": "Belum ada wallet.",
+  "createMainWallet": "Buat Dompet Utama",
+
+  "walletsTitle": "Wallets",
+  "addWalletFirst": "Tambah wallet pertama",
+  "walletNameLabel": "Nama Wallet",
+  "currencyCodeLabel": "Kode Mata Uang",
+  "initialBalanceLabel": "Saldo Awal",
+  "walletDeleteTitle": "Hapus Wallet",
+  "walletDeleteMessage": "Wallet {name} akan dihapus permanen.",
+  "@walletDeleteMessage": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "walletHasTransactions": "Wallet ini masih punya transaksi. Hapus dulu transaksinya.",
+  "needTwoWallets": "Butuh minimal 2 wallet untuk melakukan transfer.",
+  "walletsMustDiffer": "Wallet asal dan tujuan harus berbeda.",
+
+  "transferTitle": "Transfer Antar Wallet",
+  "transferShort": "Transfer",
+  "noCategoryLabel": "Tanpa kategori",
+  "editTransferTitle": "Edit Transfer",
+  "fromWalletLabel": "Dari Wallet",
+  "toWalletLabel": "Ke Wallet",
+  "transferAmountLabel": "Jumlah Transfer",
+  "transferButton": "Transfer",
+
+  "savingsTitle": "Tabungan",
+  "addSavingsGoal": "Buat target tabungan",
+  "savingsGoalTitle": "Target Tabungan Baru",
+  "savingsTargetLabel": "Target Nominal",
+  "savingsNoteLabel": "Catatan (opsional)",
+  "savingsRemainingLabel": "Sisa: {value}",
+  "@savingsRemainingLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "savingsAddDepositTitle": "Tambah Tabungan",
+  "savingsDepositAmountLabel": "Nominal",
+  "savingsEditTitle": "Edit Target Tabungan",
+  "savingsDeleteTitle": "Hapus Target Tabungan",
+  "savingsDeleteMessage": "Target ini akan dihapus permanen. Lanjutkan?",
+  "savingsNeedWallet": "Tambahkan wallet terlebih dahulu.",
+
+  "settingsTitle": "Pengaturan",
+  "dailyNotificationTitle": "Notifikasi Harian",
+  "dailyNotificationLoading": "Memuat...",
+  "dailyNotificationTime": "Pengingat pukul {time}",
+  "@dailyNotificationTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "changeReminderTime": "Ubah Jam Pengingat",
+  "languageLabel": "Bahasa",
+  "currencyDefaultLabel": "Mata Uang Default",
+  "securityLabel": "Keamanan",
+  "appLockTitle": "App Lock",
+  "biometricTitle": "Gunakan Biometrik",
+  "biometricPrompt": "Aktifkan biometrik untuk unlock lebih cepat?",
+  "categoriesTitle": "Kategori",
+  "categoriesSubtitle": "Kelola kategori & keyword",
+  "insightsTitle": "Insight",
+  "insightsSubtitle": "Grafik & tren keuangan",
+  "backupTitle": "Backup Terenkripsi",
+  "backupSubtitle": "Simpan file backup di perangkat",
+  "restoreTitle": "Restore Backup",
+  "restoreSubtitle": "Pilih file backup terenkripsi",
+  "backupSaved": "Backup tersimpan: {path}",
+  "@backupSaved": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "backupFailed": "Gagal membuat backup.",
+  "restoreSuccess": "Restore berhasil.",
+  "restoreFailed": "Restore gagal.",
+  "statusActive": "Aktif",
+  "statusInactive": "Nonaktif",
+  "optionalIfAvailable": "Opsional jika tersedia",
+
+  "onboardingTitle": "Kelola keuanganmu secara offline",
+  "onboardingSubtitle": "Pantau pemasukan, pengeluaran, tabungan, dan wallet tanpa koneksi internet.",
+  "onboardingCard1Title": "Catat transaksi harian",
+  "onboardingCard1Desc": "Input cepat dengan auto kategori berbasis keyword.",
+  "onboardingCard2Title": "Pantau tabungan & wallet",
+  "onboardingCard2Desc": "Multi wallet dan target tabungan selalu terukur.",
+  "onboardingCard3Title": "Notifikasi pengingat",
+  "onboardingCard3Desc": "Atur jam pengingat agar tidak lupa mencatat.",
+  "onboardingStart": "Mulai Sekarang",
+  "onboardingSetupPin": "Atur PIN & Biometrik",
+
+  "appLockTitle": "Masukkan PIN",
+  "setPinTitle": "Set PIN",
+  "appLockSubtitle": "Untuk menjaga keamanan data keuanganmu.",
+  "pinLabel": "PIN",
+  "confirmPinLabel": "Konfirmasi PIN",
+  "unlockButton": "Buka Aplikasi",
+  "biometricButton": "Gunakan Biometrik",
+  "pinWrong": "PIN salah",
+  "pinTooShort": "PIN minimal 4 digit.",
+  "pinMismatch": "PIN tidak sama.",
+  "biometricFailed": "Biometrik gagal",
+
+  "categoriesEmpty": "Tambah kategori",
+  "categoryTypeExpense": "Pengeluaran",
+  "categoryTypeIncome": "Pemasukan",
+  "keywordLabel": "Keyword (pisah dengan koma)",
+  "nameLabel": "Nama",
+  "deleteCategoryTitle": "Hapus Kategori",
+  "deleteCategoryMessage": "Kategori {name} akan dihapus permanen.",
+  "@deleteCategoryMessage": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+
+  "insightTrendTitle": "Income vs Expense (6 bulan)",
+  "insightCategoryTitle": "Pengeluaran per Kategori",
+  "insightNoTrend": "Belum ada data tren.",
+  "insightNoCategory": "Belum ada data kategori.",
+
+  "commonCancel": "Batal",
+  "commonSave": "Simpan",
+  "commonDelete": "Hapus",
+  "commonEdit": "Edit",
+  "commonAdd": "Tambah",
+  "commonYes": "Ya",
+  "commonNo": "Tidak",
+  "commonStart": "Mulai",
+  "commonContinue": "Lanjut"
+}
