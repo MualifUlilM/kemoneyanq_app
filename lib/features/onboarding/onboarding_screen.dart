@@ -46,7 +46,7 @@ class OnboardingScreen extends ConsumerWidget {
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton(
-                  onPressed: () => _completeOnboarding(context, ref),
+                  onPressed: () => _completeOnboarding(ref),
                   child: Text(l10n.onboardingStart),
                 ),
               ),
@@ -96,7 +96,7 @@ class _OnboardingCard extends StatelessWidget {
   }
 }
 
-Future<void> _completeOnboarding(BuildContext context, WidgetRef ref) async {
+Future<void> _completeOnboarding(WidgetRef ref) async {
   final service = await ref.read(onboardingServiceProvider.future);
   await service.setComplete();
   ref.invalidate(onboardingStatusProvider);
@@ -117,7 +117,7 @@ Future<void> _setupPin(BuildContext context, WidgetRef ref) async {
   await ref
       .read(appLockControllerProvider.notifier)
       .enablePin(pin: pin, biometric: biometric);
-  await _completeOnboarding(context, ref);
+  await _completeOnboarding(ref);
 }
 
 Future<String?> _promptPin(BuildContext context) async {

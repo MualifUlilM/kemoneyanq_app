@@ -66,10 +66,11 @@ class _TransactionFormScreenState extends ConsumerState<TransactionFormScreen> {
       return;
     }
     if (tx.type == TransactionType.transfer) {
-      if (mounted) {
-        _showSnackBar('Transfer tidak bisa diedit dari sini.');
-        Future.microtask(() => Navigator.of(context).maybePop());
+      if (!mounted) {
+        return;
       }
+      _showSnackBar('Transfer tidak bisa diedit dari sini.');
+      Navigator.of(context).maybePop();
       return;
     }
 

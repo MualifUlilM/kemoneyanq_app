@@ -238,6 +238,9 @@ Future<void> _showEditWallet(
     final initial = await crypto.decryptInt(wallet.encryptedInitialBalance!);
     balanceController.text = initial.toString();
   }
+  if (!context.mounted) {
+    return;
+  }
 
   final result = await showDialog<bool>(
     context: context,
@@ -325,6 +328,10 @@ Future<void> _confirmDeleteWallet(
         SnackBar(content: Text(AppLocalizations.of(context)!.walletHasTransactions)),
       );
     }
+    return;
+  }
+
+  if (!context.mounted) {
     return;
   }
 
